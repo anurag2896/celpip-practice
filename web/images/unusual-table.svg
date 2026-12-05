@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Helvetica, Arial, sans-serif">
+<rect width="800" height="500" fill="#f3ead8"/>
+<rect y="0" width="800" height="500" fill="#f3ead8"/>
+<ellipse cx="400" cy="300" rx="320" ry="140" fill="#a8743f" stroke="#6d4a26" stroke-width="5"/><path d="M120,320 L120,470 M680,320 L680,470 M300,400 L300,490 M500,400 L500,490" stroke="#6d4a26" stroke-width="16"/><circle cx="300" cy="490" r="10" fill="#333"/><circle cx="500" cy="490" r="10" fill="#333"/>
+<ellipse cx="400" cy="300" rx="130" ry="58" fill="#cfeee0" stroke="#7aa" stroke-width="4"/>
+<path d="M320,325 q-8,-25 0,-40 q8,15 0,40" fill="#3a9a4a"/><path d="M320,325 q14,-18 18,-30 q-14,8 -18,30" fill="#4bb35a"/>
+<path d="M360,325 q-8,-25 0,-40 q8,15 0,40" fill="#3a9a4a"/><path d="M360,325 q14,-18 18,-30 q-14,8 -18,30" fill="#4bb35a"/>
+<path d="M400,325 q-8,-25 0,-40 q8,15 0,40" fill="#3a9a4a"/><path d="M400,325 q14,-18 18,-30 q-14,8 -18,30" fill="#4bb35a"/>
+<path d="M440,325 q-8,-25 0,-40 q8,15 0,40" fill="#3a9a4a"/><path d="M440,325 q14,-18 18,-30 q-14,8 -18,30" fill="#4bb35a"/>
+<path d="M480,325 q-8,-25 0,-40 q8,15 0,40" fill="#3a9a4a"/><path d="M480,325 q14,-18 18,-30 q-14,8 -18,30" fill="#4bb35a"/>
+<ellipse cx="400" cy="300" rx="185" ry="85" fill="none" stroke="#555" stroke-width="12"/><ellipse cx="400" cy="300" rx="185" ry="85" fill="none" stroke="#c9b28a" stroke-width="12" stroke-dasharray="4 10"/>
+<rect x="300" y="370" width="46" height="30" rx="4" fill="#c0392b"/><rect x="330" y="356" width="14" height="16" fill="#c0392b"/><rect x="352" y="375" width="44" height="24" rx="3" fill="#2980b9"/><rect x="402" y="377" width="44" height="22" rx="3" fill="#27ae60"/><path d="M356,375 q18,-16 36,0 z" fill="#fff"/><path d="M406,377 q18,-16 36,0 z" fill="#fff"/><circle cx="374" cy="368" r="4" fill="#e67e22"/><circle cx="424" cy="370" r="4" fill="#8e44ad"/>
+<circle cx="670" cy="300" r="18" fill="#fff" stroke="#bbb"/><circle cx="694" cy="290" r="5" fill="#ffe066" stroke="#c9a23a"/>
+<circle cx="591" cy="381" r="18" fill="#fff" stroke="#bbb"/><circle cx="615" cy="371" r="5" fill="#ffe066" stroke="#c9a23a"/>
+<circle cx="400" cy="415" r="18" fill="#fff" stroke="#bbb"/><circle cx="424" cy="405" r="5" fill="#ffe066" stroke="#c9a23a"/>
+<circle cx="209" cy="381" r="18" fill="#fff" stroke="#bbb"/><circle cx="233" cy="371" r="5" fill="#ffe066" stroke="#c9a23a"/>
+<circle cx="130" cy="300" r="18" fill="#fff" stroke="#bbb"/><circle cx="154" cy="290" r="5" fill="#ffe066" stroke="#c9a23a"/>
+<circle cx="209" cy="219" r="18" fill="#fff" stroke="#bbb"/><circle cx="233" cy="209" r="5" fill="#ffe066" stroke="#c9a23a"/>
+<circle cx="400" cy="185" r="18" fill="#fff" stroke="#bbb"/><circle cx="424" cy="175" r="5" fill="#ffe066" stroke="#c9a23a"/>
+<circle cx="591" cy="219" r="18" fill="#fff" stroke="#bbb"/><circle cx="615" cy="209" r="5" fill="#ffe066" stroke="#c9a23a"/>
+<rect x="370" y="430" width="60" height="14" fill="#8a5d30" stroke="#5a3d1e"/><rect x="394" y="434" width="12" height="5" fill="#ddd"/>
+<g><rect x="660" y="30" width="110" height="30" rx="5" fill="#fff8d6" stroke="#b8962e" stroke-width="2"/><text x="715.0" y="51" text-anchor="middle" font-size="16" font-weight="bold" fill="#5a4410">$4,500</text></g>
+</svg>

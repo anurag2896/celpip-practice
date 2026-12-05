@@ -1,0 +1,2074 @@
+{
+  "speaking_tasks": [
+    {
+      "key": "advice",
+      "number": 1,
+      "label": "Task 1",
+      "name": "Giving Advice",
+      "prep": 30,
+      "response": 90,
+      "folder": "speaking-01-giving-advice"
+    },
+    {
+      "key": "experience",
+      "number": 2,
+      "label": "Task 2",
+      "name": "Talking about a Personal Experience",
+      "prep": 30,
+      "response": 60,
+      "folder": "speaking-02-personal-experience"
+    },
+    {
+      "key": "scene",
+      "number": 3,
+      "label": "Task 3",
+      "name": "Describing a Scene",
+      "prep": 30,
+      "response": 60,
+      "folder": "speaking-03-describing-a-scene"
+    },
+    {
+      "key": "predict",
+      "number": 4,
+      "label": "Task 4",
+      "name": "Making Predictions",
+      "prep": 30,
+      "response": 60,
+      "folder": "speaking-04-making-predictions"
+    },
+    {
+      "key": "persuade",
+      "number": 5,
+      "label": "Task 5",
+      "name": "Comparing and Persuading",
+      "choose": 60,
+      "prep": 60,
+      "response": 60,
+      "folder": "speaking-05-comparing-persuading"
+    },
+    {
+      "key": "difficult",
+      "number": 6,
+      "label": "Task 6",
+      "name": "Dealing with a Difficult Situation",
+      "prep": 60,
+      "response": 60,
+      "folder": "speaking-06-difficult-situation"
+    },
+    {
+      "key": "opinion",
+      "number": 7,
+      "label": "Task 7",
+      "name": "Expressing Opinions",
+      "prep": 30,
+      "response": 90,
+      "folder": "speaking-07-expressing-opinions"
+    },
+    {
+      "key": "unusual",
+      "number": 8,
+      "label": "Task 8",
+      "name": "Describing an Unusual Situation",
+      "prep": 30,
+      "response": 60,
+      "folder": "speaking-08-unusual-situation"
+    }
+  ],
+  "writing_tasks": [
+    {
+      "key": "email",
+      "number": 1,
+      "label": "Task 1",
+      "name": "Writing an Email",
+      "minutes": 27,
+      "words": [
+        150,
+        200
+      ],
+      "folder": "writing-1-email"
+    },
+    {
+      "key": "survey",
+      "number": 2,
+      "label": "Task 2",
+      "name": "Responding to Survey Questions",
+      "minutes": 26,
+      "words": [
+        150,
+        200
+      ],
+      "folder": "writing-2-survey"
+    }
+  ],
+  "questions": {
+    "advice": [
+      {
+        "id": "advice-1",
+        "prompt": "Your coworker, Daniel, has been offered a job in another city. The pay is much higher, but his wife and children are happy where they live now. Daniel cannot decide what to do. Give Daniel some advice about how to make this decision."
+      },
+      {
+        "id": "advice-2",
+        "prompt": "Your cousin is starting college next month and will live on her own for the first time. She is worried about managing her money. Give your cousin some advice about budgeting and living on a student income."
+      },
+      {
+        "id": "advice-3",
+        "prompt": "Your neighbour, Mr. Alvarez, has just retired. He says he feels bored and lonely because he no longer sees his coworkers every day. Give Mr. Alvarez some advice about how to stay active and meet new people."
+      },
+      {
+        "id": "advice-4",
+        "prompt": "Your friend, Priya, is moving to Canada in November and has never lived somewhere with a cold winter. Give Priya some advice about how to prepare for her first Canadian winter."
+      },
+      {
+        "id": "advice-5",
+        "prompt": "Your younger brother wants to buy his first used car, and he has found one online that looks like a good deal. Give your brother some advice about what he should do before he buys it."
+      },
+      {
+        "id": "advice-extra-01",
+        "prompt": "Your colleague wants to bike to work, but has never ridden in city traffic. Advise them on how to start commuting safely and comfortably."
+      },
+      {
+        "id": "advice-extra-02",
+        "prompt": "Your friend is nervous about giving a wedding toast. Advise her on preparing and delivering it."
+      },
+      {
+        "id": "advice-extra-03",
+        "prompt": "Your uncle wants to use video calls to stay in touch with family but finds the technology frustrating. Suggest ways for him to get started."
+      },
+      {
+        "id": "advice-extra-04",
+        "prompt": "Your sister is adopting a rescue dog next month. Advise her on preparing her home and helping the dog settle in."
+      },
+      {
+        "id": "advice-extra-05",
+        "prompt": "Your friend has an interview for a job she really wants. Advise her on what to do before the interview and how to follow up."
+      },
+      {
+        "id": "advice-extra-06",
+        "prompt": "A new coworker wants to get to know the team without interrupting people during work. Give them some advice."
+      },
+      {
+        "id": "advice-extra-07",
+        "prompt": "Your neighbour wants to grow vegetables on a small balcony. Advise him on what to try first and how to look after the plants."
+      },
+      {
+        "id": "advice-extra-08",
+        "prompt": "Your cousin signed up for an evening course and is worried about keeping up while working full-time. Advise him on managing his week."
+      },
+      {
+        "id": "advice-extra-09",
+        "prompt": "Your friend keeps buying takeout because groceries spoil before she uses them. Suggest practical ways to plan meals and waste less food."
+      },
+      {
+        "id": "advice-extra-10",
+        "prompt": "Your brother is hosting his first dinner for six people. Advise him on planning a meal and managing his time."
+      },
+      {
+        "id": "advice-extra-11",
+        "prompt": "A friend will take their first overnight train and wants to be comfortable. Advise them on what to bring and how to prepare."
+      },
+      {
+        "id": "advice-extra-12",
+        "prompt": "Your coworker wants to save for a trip but often spends more than planned on weekends. Give them practical savings advice."
+      },
+      {
+        "id": "advice-extra-13",
+        "prompt": "Your cousin wants to volunteer but does not know what kind of role would suit her. Advise her on choosing where to apply."
+      },
+      {
+        "id": "advice-extra-14",
+        "prompt": "Your friend wants to turn a spare room into a quiet study space on a small budget. Offer practical suggestions."
+      },
+      {
+        "id": "advice-extra-15",
+        "prompt": "Your classmate wants to speak up more during group discussions but feels nervous. Advise them on how to participate more confidently."
+      }
+    ],
+    "experience": [
+      {
+        "id": "experience-1",
+        "prompt": "Talk about a time when you had to learn a new skill very quickly. What was the skill, why did you need to learn it, and how did you manage?"
+      },
+      {
+        "id": "experience-2",
+        "prompt": "Talk about a time when an important plan you made did not go the way you expected. What happened, and what did you do about it?"
+      },
+      {
+        "id": "experience-3",
+        "prompt": "Talk about a time when someone helped you when you really needed it. Who helped you, what did they do, and how did you feel?"
+      },
+      {
+        "id": "experience-4",
+        "prompt": "Talk about an achievement at work, at school, or in your community that you are proud of. What did you do, and why was it important to you?"
+      },
+      {
+        "id": "experience-5",
+        "prompt": "Talk about a time when you had to make a difficult choice between two things you wanted. What were the choices, and how did you decide?"
+      },
+      {
+        "id": "experience-extra-01",
+        "prompt": "Talk about a time you gave someone unexpected good news. What did you tell them, and how did they react?"
+      },
+      {
+        "id": "experience-extra-02",
+        "prompt": "Talk about a time you changed your mind after listening to someone. What was your original view, and what persuaded you?"
+      },
+      {
+        "id": "experience-extra-03",
+        "prompt": "Talk about a time you got lost somewhere unfamiliar. What went wrong, and how did you find your way?"
+      },
+      {
+        "id": "experience-extra-04",
+        "prompt": "Talk about a time you helped a stranger. What did you notice, and what happened after you offered help?"
+      },
+      {
+        "id": "experience-extra-05",
+        "prompt": "Talk about a time you made a purchase you later regretted. Why did you buy it, and what did you do afterward?"
+      },
+      {
+        "id": "experience-extra-06",
+        "prompt": "Talk about a time you had to explain a complicated idea to someone. How did you make it easier to understand?"
+      },
+      {
+        "id": "experience-extra-07",
+        "prompt": "Talk about a time a trip was delayed. What did you do while you waited, and how did the delay affect your plans?"
+      },
+      {
+        "id": "experience-extra-08",
+        "prompt": "Talk about a time you worked with someone whose style was very different from yours. How did you adapt, and what was the outcome?"
+      },
+      {
+        "id": "experience-extra-09",
+        "prompt": "Talk about a time you were surprised by a friend's kindness. What happened, and why did it matter to you?"
+      },
+      {
+        "id": "experience-extra-10",
+        "prompt": "Talk about a time you had to start over on a project. What led to that decision, and how did you approach the second attempt?"
+      },
+      {
+        "id": "experience-extra-11",
+        "prompt": "Talk about a time you made someone feel welcome. What did you do, and how did the person respond?"
+      },
+      {
+        "id": "experience-extra-12",
+        "prompt": "Talk about a time you disagreed with feedback you received. How did you respond, and what happened next?"
+      },
+      {
+        "id": "experience-extra-13",
+        "prompt": "Talk about a time you chose to spend a day differently from your usual routine. What did you do, and how did it turn out?"
+      },
+      {
+        "id": "experience-extra-14",
+        "prompt": "Talk about a time you had to ask for an extension. Why did you need one, and how did the other person respond?"
+      },
+      {
+        "id": "experience-extra-15",
+        "prompt": "Talk about a time you improved a process at home, at work, or at school. What problem did you notice, and what changed?"
+      }
+    ],
+    "scene": [
+      {
+        "id": "scene-park",
+        "image": "images/scene-park.jpg",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image_description": "In a city park, a group is picnicking on a checked blanket under a tree. A child looks up at a yellow kite caught in the branches. A brown dog is running after a blue ball near the pond. On the right, a jogger is coming down the path past an ice cream cart. Dark clouds hang above the park."
+      },
+      {
+        "id": "scene-moving",
+        "image": "images/scene-moving.jpg",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image_description": "Two movers are trying to angle a large green sofa through a front door. On the left, the back of a white moving truck is open and a person is carrying drinks. A woman is holding a clipboard beside a leaning stack of cardboard boxes."
+      },
+      {
+        "id": "scene-market",
+        "image": "images/scene-market.jpg",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image_description": "An outdoor farmers’ market. On the left a vendor weighs apples for a customer with a stroller. In the middle a guitarist plays behind an open case and two children dance. On the right a baker serves a queue and the customer at the front checks his pockets. In the foreground a cyclist is approaching oranges spilled from a paper bag."
+      },
+      {
+        "id": "scene-winter",
+        "image": "images/scene-winter.jpg",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image_description": "On the left, a bus approaches a snowy stop as a pedestrian runs toward it. In the centre, a person holding a takeaway cup is losing their balance on the icy sidewalk. On the right, two children are working on a snowman and another person is shovelling in front of a shop."
+      },
+      {
+        "id": "scene-library",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-library.jpg",
+        "image_description": "At a library counter, a worker is handling a stack of books. A child reaches for a book near the bottom of a tall, leaning pile. Beside the child, a man is stretching out a hand toward a slipping blue book near a library cart."
+      },
+      {
+        "id": "scene-ferry",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-ferry.jpg",
+        "image_description": "A deckhand at the left raises a hand beside a raised ferry loading ramp. On the right, a hat is blowing toward the railing as someone reaches for it, and another traveller bends to grab a rolling blue suitcase."
+      },
+      {
+        "id": "scene-greenhouse",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-greenhouse.jpg",
+        "image_description": "In a greenhouse, a volunteer carries a tray of seedlings down the aisle. On the right, a customer reaches toward a tilted terracotta pot. A hose is lying on the ground next to a growing puddle."
+      },
+      {
+        "id": "scene-gym",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-gym.jpg",
+        "image_description": "In an indoor gym, a volleyball is above the net while players wait to receive it. A coach near the front is helping a player with a shoelace. A blue water bottle lies on its side near the court boundary."
+      },
+      {
+        "id": "scene-bakery",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-bakery.jpg",
+        "image_description": "A baker arranges bread at a rack behind the counter. On the right, a customer waits next to the glass pastry display. Between them, an employee is reaching toward a white pastry box that is tipping off the counter."
+      },
+      {
+        "id": "scene-station",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-station.jpg",
+        "image_description": "A train is approaching the platform. Two travellers sit on a bench and a station worker beside them helps a passenger with luggage. In the foreground a person reaches for a light scarf that is blowing over a puddle."
+      },
+      {
+        "id": "scene-campground",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-campground.jpg",
+        "image_description": "Two campers are setting up a green and grey tent. A camper on the left is approaching with an armful of firewood. At the picnic table on the right, another camper is reaching for a cup that is tipping over the edge."
+      },
+      {
+        "id": "scene-school-fair",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-school-fair.jpg",
+        "image_description": "Volunteers are hanging colourful bunting at a school fair. At the craft stall on the left, a person is reaching to steady a cardboard display board. On the right, people are queuing at a table covered with a checked cloth."
+      },
+      {
+        "id": "scene-flower-shop",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-flower-shop.jpg",
+        "image_description": "A florist on the left is wrapping a bouquet at the counter. A customer holds the shop door open. On the right, an assistant pushes a trolley full of plants toward a curled mat at the entrance."
+      },
+      {
+        "id": "scene-pool",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-pool.jpg",
+        "image_description": "A lifeguard is watching an outdoor pool from a chair under a red umbrella. In the foreground, an instructor holds a blue kickboard for children in the shallow water. On the right, a beach ball is in the air between a person in the pool and someone on the deck."
+      },
+      {
+        "id": "scene-food-truck",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-food-truck.jpg",
+        "image_description": "A cook is passing a takeaway box through the window of a food truck. In front of the truck, a person is reaching down toward a loose napkin blowing just above a puddle."
+      },
+      {
+        "id": "scene-boat-rental",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-boat-rental.jpg",
+        "image_description": "At a lakeside boat rental, a customer in a red life jacket stands with one foot near the edge of a red canoe. An attendant crouches to steady it. At the right, another person leans out of a green canoe to reach a paddle floating beside the dock."
+      },
+      {
+        "id": "scene-museum",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-museum.jpg",
+        "image_description": "A museum guide points toward a large dinosaur skeleton while visitors watch. In the foreground, someone bends down in the middle of the gallery to gather dropped pamphlets."
+      },
+      {
+        "id": "scene-community-garden",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-community-garden.jpg",
+        "image_description": "Volunteers are planting seedlings in rows on the left. A child with a watering can stands at a tap on the right. Further back, a volunteer is reaching for an unsteady wheelbarrow loaded with soil."
+      },
+      {
+        "id": "scene-bus-exchange",
+        "prompt": "Describe some things that are happening in the picture as well as you can. The person you are speaking to cannot see the picture.",
+        "image": "images/scene-bus-exchange.jpg",
+        "image_description": "At a bus exchange in the rain, a passenger is about to step onto a bus with a rolling blue suitcase. Behind her, a man is running toward the bus with one hand raised. On the left, someone is holding an open umbrella over the wet pavement."
+      }
+    ],
+    "predict": [
+      {
+        "id": "predict-park",
+        "image": "images/scene-park.jpg",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image_description": "In a city park, a group is picnicking on a checked blanket under a tree. A child looks up at a yellow kite caught in the branches. A brown dog is running after a blue ball near the pond. On the right, a jogger is coming down the path past an ice cream cart. Dark clouds hang above the park."
+      },
+      {
+        "id": "predict-moving",
+        "image": "images/scene-moving.jpg",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image_description": "Two movers are trying to angle a large green sofa through a front door. On the left, the back of a white moving truck is open and a person is carrying drinks. A woman is holding a clipboard beside a leaning stack of cardboard boxes."
+      },
+      {
+        "id": "predict-market",
+        "image": "images/scene-market.jpg",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image_description": "An outdoor farmers’ market. On the left a vendor weighs apples for a customer with a stroller. In the middle a guitarist plays behind an open case and two children dance. On the right a baker serves a queue and the customer at the front checks his pockets. In the foreground a cyclist is approaching oranges spilled from a paper bag."
+      },
+      {
+        "id": "predict-winter",
+        "image": "images/scene-winter.jpg",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image_description": "On the left, a bus approaches a snowy stop as a pedestrian runs toward it. In the centre, a person holding a takeaway cup is losing their balance on the icy sidewalk. On the right, two children are working on a snowman and another person is shovelling in front of a shop."
+      },
+      {
+        "id": "predict-library",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-library.jpg",
+        "image_description": "At a library counter, a worker is handling a stack of books. A child reaches for a book near the bottom of a tall, leaning pile. Beside the child, a man is stretching out a hand toward a slipping blue book near a library cart."
+      },
+      {
+        "id": "predict-ferry",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-ferry.jpg",
+        "image_description": "A deckhand at the left raises a hand beside a raised ferry loading ramp. On the right, a hat is blowing toward the railing as someone reaches for it, and another traveller bends to grab a rolling blue suitcase."
+      },
+      {
+        "id": "predict-greenhouse",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-greenhouse.jpg",
+        "image_description": "In a greenhouse, a volunteer carries a tray of seedlings down the aisle. On the right, a customer reaches toward a tilted terracotta pot. A hose is lying on the ground next to a growing puddle."
+      },
+      {
+        "id": "predict-gym",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-gym.jpg",
+        "image_description": "In an indoor gym, a volleyball is above the net while players wait to receive it. A coach near the front is helping a player with a shoelace. A blue water bottle lies on its side near the court boundary."
+      },
+      {
+        "id": "predict-bakery",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-bakery.jpg",
+        "image_description": "A baker arranges bread at a rack behind the counter. On the right, a customer waits next to the glass pastry display. Between them, an employee is reaching toward a white pastry box that is tipping off the counter."
+      },
+      {
+        "id": "predict-station",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-station.jpg",
+        "image_description": "A train is approaching the platform. Two travellers sit on a bench and a station worker beside them helps a passenger with luggage. In the foreground a person reaches for a light scarf that is blowing over a puddle."
+      },
+      {
+        "id": "predict-campground",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-campground.jpg",
+        "image_description": "Two campers are setting up a green and grey tent. A camper on the left is approaching with an armful of firewood. At the picnic table on the right, another camper is reaching for a cup that is tipping over the edge."
+      },
+      {
+        "id": "predict-school-fair",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-school-fair.jpg",
+        "image_description": "Volunteers are hanging colourful bunting at a school fair. At the craft stall on the left, a person is reaching to steady a cardboard display board. On the right, people are queuing at a table covered with a checked cloth."
+      },
+      {
+        "id": "predict-flower-shop",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-flower-shop.jpg",
+        "image_description": "A florist on the left is wrapping a bouquet at the counter. A customer holds the shop door open. On the right, an assistant pushes a trolley full of plants toward a curled mat at the entrance."
+      },
+      {
+        "id": "predict-pool",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-pool.jpg",
+        "image_description": "A lifeguard is watching an outdoor pool from a chair under a red umbrella. In the foreground, an instructor holds a blue kickboard for children in the shallow water. On the right, a beach ball is in the air between a person in the pool and someone on the deck."
+      },
+      {
+        "id": "predict-food-truck",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-food-truck.jpg",
+        "image_description": "A cook is passing a takeaway box through the window of a food truck. In front of the truck, a person is reaching down toward a loose napkin blowing just above a puddle."
+      },
+      {
+        "id": "predict-boat-rental",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-boat-rental.jpg",
+        "image_description": "At a lakeside boat rental, a customer in a red life jacket stands with one foot near the edge of a red canoe. An attendant crouches to steady it. At the right, another person leans out of a green canoe to reach a paddle floating beside the dock."
+      },
+      {
+        "id": "predict-museum",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-museum.jpg",
+        "image_description": "A museum guide points toward a large dinosaur skeleton while visitors watch. In the foreground, someone bends down in the middle of the gallery to gather dropped pamphlets."
+      },
+      {
+        "id": "predict-community-garden",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-community-garden.jpg",
+        "image_description": "Volunteers are planting seedlings in rows on the left. A child with a watering can stands at a tap on the right. Further back, a volunteer is reaching for an unsteady wheelbarrow loaded with soil."
+      },
+      {
+        "id": "predict-bus-exchange",
+        "prompt": "In this picture, what do you think will most probably happen next?",
+        "image": "images/scene-bus-exchange.jpg",
+        "image_description": "At a bus exchange in the rain, a passenger is about to step onto a bus with a rolling blue suitcase. Behind her, a man is running toward the bus with one hand raised. On the left, someone is holding an open umbrella over the wet pavement."
+      }
+    ],
+    "persuade": [
+      {
+        "id": "persuade-vacation",
+        "prompt": "Your family is planning a one-week summer vacation and has found two options. Choose the option that you prefer. In the next section, you will need to persuade a family member that your choice is better. If you do not choose an option, the computer will choose the one on the left.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Lakeside cabin",
+            "details": [
+              "3-hour drive from home",
+              "$1,400 for the week",
+              "Canoe and fishing gear included",
+              "No Wi-Fi; nearest store 20 minutes away"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Downtown hotel in a big city",
+            "details": [
+              "1-hour flight",
+              "$2,100 for the week, breakfast included",
+              "Museums, shopping, and restaurants nearby",
+              "Small rooms; busy and noisy streets"
+            ]
+          }
+        ],
+        "part2_prompt": "Your brother does not like either of your ideas. He wants the family to go on a camping trip in a national park instead. Persuade your brother that your choice is better than his. Explain why it is a better choice for the whole family.",
+        "part2_options": [
+          {
+            "label": "Your brother's idea",
+            "name": "Camping in a national park",
+            "details": [
+              "4-hour drive",
+              "$450 for campsite fees",
+              "Hiking trails and a beach",
+              "Must bring and set up tents; shared washrooms"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-car",
+        "prompt": "Your family needs to replace its old car and has narrowed the choice to two vehicles. Choose the option that you prefer. In the next section, you will need to persuade a family member that your choice is better. If you do not choose an option, the computer will choose the one on the left.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Compact hybrid car",
+            "details": [
+              "$31,000",
+              "Very low fuel costs",
+              "Seats 5; small trunk",
+              "Easy to park in the city"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Minivan",
+            "details": [
+              "$42,000",
+              "Seats 8; lots of storage space",
+              "Higher fuel costs",
+              "Sliding doors; comfortable for long trips"
+            ]
+          }
+        ],
+        "part2_prompt": "Your spouse thinks the family should buy a pickup truck instead. Persuade your spouse that your choice is better than a pickup truck.",
+        "part2_options": [
+          {
+            "label": "Your spouse's idea",
+            "name": "Pickup truck",
+            "details": [
+              "$48,000",
+              "Can tow a trailer or boat",
+              "Seats 5; open cargo bed",
+              "High fuel costs; hard to park downtown"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-party",
+        "prompt": "Your team at work is organizing a farewell party for a coworker who is retiring. You have been asked to suggest a place. Choose the option that you prefer. In the next section, you will need to persuade someone that your choice is better. If you do not choose an option, the computer will choose the one on the left.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Italian restaurant",
+            "details": [
+              "Private room for 25 people",
+              "$45 per person",
+              "10-minute walk from the office",
+              "Quiet; good for speeches"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Bowling alley",
+            "details": [
+              "Four lanes reserved for 3 hours",
+              "$30 per person, pizza included",
+              "20-minute drive",
+              "Loud music; fun team activity"
+            ]
+          }
+        ],
+        "part2_prompt": "Your coworker, Ms. Chen, suggests having a potluck lunch in the office meeting room instead. Persuade Ms. Chen that your choice is better.",
+        "part2_options": [
+          {
+            "label": "Ms. Chen's idea",
+            "name": "Office potluck lunch",
+            "details": [
+              "Free (everyone brings a dish)",
+              "In the office meeting room",
+              "During the lunch hour only",
+              "Some people may not have time to cook"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-apartment",
+        "prompt": "You and your partner are moving and have found two apartments to rent. Choose the option that you prefer. In the next section, you will need to persuade someone that your choice is better. If you do not choose an option, the computer will choose the one on the left.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Small downtown apartment",
+            "details": [
+              "1 bedroom, 550 sq ft",
+              "$2,300 per month",
+              "5-minute walk to work and the subway",
+              "No parking; no balcony"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Large suburban apartment",
+            "details": [
+              "2 bedrooms, 950 sq ft",
+              "$2,000 per month",
+              "45-minute commute by bus",
+              "Free parking; large balcony; near a park"
+            ]
+          }
+        ],
+        "part2_prompt": "Your partner's friend suggests that you both move into a shared house with three roommates to save money. Persuade the friend that your choice is better.",
+        "part2_options": [
+          {
+            "label": "The friend's idea",
+            "name": "Shared house with 3 roommates",
+            "details": [
+              "Private bedroom; shared kitchen and bathroom",
+              "$1,100 per month for the two of you",
+              "30-minute commute",
+              "Large backyard; less privacy"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-01",
+        "prompt": "Your book club needs a regular meeting venue. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Library room",
+            "details": [
+              "Free",
+              "closes at 8 p.m.",
+              "quiet room for 12"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Independent café",
+            "details": [
+              "$8 minimum per person",
+              "open until 10 p.m.",
+              "central location"
+            ]
+          }
+        ],
+        "part2_prompt": "Another member suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Online meetings",
+            "details": [
+              "Free",
+              "no travel",
+              "members need reliable internet"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-02",
+        "prompt": "Your neighbourhood committee needs a venue for its spring swap meet. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "School gym",
+            "details": [
+              "$250",
+              "indoor space",
+              "tables included"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Park shelter",
+            "details": [
+              "$100",
+              "outdoors",
+              "no storage"
+            ]
+          }
+        ],
+        "part2_prompt": "The event treasurer suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Apartment lobby",
+            "details": [
+              "Free",
+              "limited space",
+              "restricted opening hours"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-03",
+        "prompt": "Your family wants an outing for a rainy Saturday. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Science museum",
+            "details": [
+              "$24 per adult",
+              "interactive exhibits",
+              "25-minute drive"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Aquarium",
+            "details": [
+              "$35 per adult",
+              "guided feeding display",
+              "15-minute walk from transit"
+            ]
+          }
+        ],
+        "part2_prompt": "Your sister suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Movie theatre",
+            "details": [
+              "$15 per ticket",
+              "near home",
+              "one screening that suits the group"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-04",
+        "prompt": "Your work team is choosing a volunteer activity. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Food bank shift",
+            "details": [
+              "Three hours indoors",
+              "training provided",
+              "early start"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Park clean-up",
+            "details": [
+              "Two hours outdoors",
+              "equipment supplied",
+              "weather dependent"
+            ]
+          }
+        ],
+        "part2_prompt": "Your team lead suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Remote fundraiser",
+            "details": [
+              "Flexible timetable",
+              "no travel",
+              "requires online promotion"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-05",
+        "prompt": "Your building committee must replace furniture in its shared lounge. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "New modular seating",
+            "details": [
+              "$1,800",
+              "washable covers",
+              "six-week delivery"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Refurbished chairs",
+            "details": [
+              "$950",
+              "individual seats",
+              "available now"
+            ]
+          }
+        ],
+        "part2_prompt": "Another resident suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Donate and reuse",
+            "details": [
+              "No purchase cost",
+              "mixed condition and sizes",
+              "volunteers collect furniture"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-06",
+        "prompt": "Your family is choosing an internet plan. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Basic fibre",
+            "details": [
+              "$55 a month",
+              "no contract",
+              "suitable for several video calls"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Premium cable",
+            "details": [
+              "$85 a month",
+              "higher download speed",
+              "two-year contract"
+            ]
+          }
+        ],
+        "part2_prompt": "Your partner suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Mobile hotspot",
+            "details": [
+              "$45 a month",
+              "portable",
+              "reduced speed after a data limit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-07",
+        "prompt": "Your friends are choosing where to take a weekend cooking class. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Community centre",
+            "details": [
+              "$45 each",
+              "group of 16",
+              "ingredients included"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Cooking studio",
+            "details": [
+              "$95 each",
+              "group of six",
+              "dinner included"
+            ]
+          }
+        ],
+        "part2_prompt": "One friend suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Online class",
+            "details": [
+              "$20 each",
+              "cook at home",
+              "buy your own ingredients"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-08",
+        "prompt": "Your workplace is choosing a space for an annual planning day. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Conference centre",
+            "details": [
+              "$650",
+              "projector and lunch included",
+              "close to transit"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Coworking loft",
+            "details": [
+              "$380",
+              "movable desks",
+              "lunch costs extra"
+            ]
+          }
+        ],
+        "part2_prompt": "A coworker suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Office boardroom",
+            "details": [
+              "Free",
+              "little room for separate groups",
+              "familiar equipment"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-09",
+        "prompt": "Your family wants a way to take weekend trips without buying a car. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Car-share membership",
+            "details": [
+              "Hourly rates",
+              "vehicles near home",
+              "book in advance"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Weekend rentals",
+            "details": [
+              "Flat day rate",
+              "larger vehicles",
+              "pick up at airport"
+            ]
+          }
+        ],
+        "part2_prompt": "Your brother suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Intercity coach",
+            "details": [
+              "Lower fares on major routes",
+              "fixed schedule",
+              "limited access to rural destinations"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-10",
+        "prompt": "Your community group needs a venue for a beginner exercise class. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "School gym",
+            "details": [
+              "$35 per hour",
+              "indoor",
+              "available early evenings"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Dance studio",
+            "details": [
+              "$55 per hour",
+              "mirrors and mats",
+              "limited parking"
+            ]
+          }
+        ],
+        "part2_prompt": "Another organizer suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Park lawn",
+            "details": [
+              "Free",
+              "daylight only",
+              "no shelter from rain"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-11",
+        "prompt": "You and your housemate are replacing a broken washing machine. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "New compact washer",
+            "details": [
+              "$650",
+              "two-year warranty",
+              "smaller loads"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Refurbished full-size washer",
+            "details": [
+              "$380",
+              "six-month warranty",
+              "larger loads"
+            ]
+          }
+        ],
+        "part2_prompt": "Your housemate's friend suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Nearby laundromat",
+            "details": [
+              "No upfront cost",
+              "10-minute walk",
+              "pay per load"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-12",
+        "prompt": "Your family wants to celebrate a milestone birthday. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Private brunch",
+            "details": [
+              "$32 each",
+              "wheelchair-accessible",
+              "space for speeches"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Boat cruise",
+            "details": [
+              "$58 each",
+              "meal included",
+              "weather-dependent boarding"
+            ]
+          }
+        ],
+        "part2_prompt": "Your cousin suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Picnic lunch",
+            "details": [
+              "$14 each for food",
+              "flexible guest list",
+              "guests bring chairs"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-13",
+        "prompt": "Your team needs training for a new project. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "In-person workshop",
+            "details": [
+              "$180 per person",
+              "live feedback",
+              "one weekday"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Self-paced course",
+            "details": [
+              "$75 per person",
+              "flexible",
+              "no live instructor"
+            ]
+          }
+        ],
+        "part2_prompt": "Your supervisor suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Peer-led training",
+            "details": [
+              "Free",
+              "uses real team examples",
+              "requires staff preparation"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-14",
+        "prompt": "Your relatives are selecting a place to stay while visiting. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Guest suite near home",
+            "details": [
+              "$145 a night",
+              "kitchen",
+              "no elevator"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Airport hotel",
+            "details": [
+              "$125 a night",
+              "breakfast and elevator",
+              "35 minutes away"
+            ]
+          }
+        ],
+        "part2_prompt": "Your aunt suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Stay in our living room",
+            "details": [
+              "Free",
+              "near family",
+              "no private bedroom"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "persuade-extra-15",
+        "prompt": "Your community group needs to reach residents about a new program. Choose the option you prefer. In Part 2, you will persuade someone that your choice is better. If you do not choose an option, the one on the left will be selected.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Printed mailer",
+            "details": [
+              "$360",
+              "reaches most households",
+              "one-time delivery"
+            ]
+          },
+          {
+            "label": "Option B",
+            "name": "Public open house",
+            "details": [
+              "$250",
+              "people can ask questions",
+              "evening attendance required"
+            ]
+          }
+        ],
+        "part2_prompt": "Another volunteer suggests a third option. Speak directly to this person and persuade them that your original choice works better.",
+        "part2_options": [
+          {
+            "label": "Other person's idea",
+            "name": "Social media posts",
+            "details": [
+              "Free",
+              "easy to update",
+              "limited to people online"
+            ]
+          }
+        ]
+      }
+    ],
+    "difficult": [
+      {
+        "id": "difficult-shift",
+        "prompt": "You promised your close friend that you would help him move to his new apartment this Saturday. On Thursday, your manager asks you to work an extra shift on Saturday because two employees are sick. You need the extra money, and your manager has helped you many times in the past.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your friend. Explain why you cannot help him move on Saturday.",
+          "Talk to your manager. Explain why you cannot work the extra shift."
+        ]
+      },
+      {
+        "id": "difficult-neighbour",
+        "prompt": "Your elderly neighbour's dog barks loudly every night, and your roommate cannot sleep. Your roommate wants to make a formal complaint to the landlord. You know your neighbour lives alone, is not well, and the dog is her only companion.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your roommate. Explain why you do not want to complain to the landlord, and suggest another solution.",
+          "Talk to your neighbour. Explain the problem politely and suggest a solution."
+        ]
+      },
+      {
+        "id": "difficult-laptop",
+        "prompt": "Your younger sister borrowed your laptop for a school project and accidentally spilled coffee on it. It no longer turns on, and repairs will cost $600. Your sister is a student with a part-time job. Your mother says your sister must pay for all of it, but your sister says she cannot afford it.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your sister. Explain how you would like to deal with the cost of the repair.",
+          "Talk to your mother. Explain why you think the situation should be handled differently."
+        ]
+      },
+      {
+        "id": "difficult-credit",
+        "prompt": "At a team meeting, your coworker presented an idea to save the company money. It was your idea, which you had shared with him privately last week. Your manager was very impressed and asked your coworker to lead the project.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your coworker. Explain how you feel and what you would like him to do.",
+          "Talk to your manager. Explain the situation without damaging your relationship with your coworker."
+        ]
+      },
+      {
+        "id": "difficult-extra-01",
+        "prompt": "You booked a family dinner weeks ago, but your supervisor asks you to attend an important client meeting at the same time.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your supervisor. Explain your commitment and propose a way to help the team.",
+          "Talk to the family member organizing dinner. Explain why you may be late and offer a practical alternative."
+        ]
+      },
+      {
+        "id": "difficult-extra-02",
+        "prompt": "Your community garden group has only one storage shed. Another group has started leaving bulky equipment inside without asking.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to the other group's organizer. Explain the issue and suggest a way to share the space.",
+          "Talk to your garden coordinator. Explain why you would like the groups to agree on storage rules."
+        ]
+      },
+      {
+        "id": "difficult-extra-03",
+        "prompt": "Your teammate has sent a report to a client with figures you know are out of date. They are worried an immediate correction will look unprofessional.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your teammate. Explain why a correction is needed and offer to help.",
+          "Talk to your manager. Explain what happened and recommend a next step."
+        ]
+      },
+      {
+        "id": "difficult-extra-04",
+        "prompt": "Your friend expects to stay at your apartment next weekend, but your landlord has scheduled repairs that will leave the spare room unusable.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your friend. Explain the situation and suggest another arrangement.",
+          "Talk to your landlord. Explain your plans and ask whether the repairs can be rescheduled."
+        ]
+      },
+      {
+        "id": "difficult-extra-05",
+        "prompt": "Your sister wants to bring her dog to your birthday picnic. One guest is afraid of dogs and has already agreed to come.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your sister. Explain the issue and suggest a compromise.",
+          "Talk to the guest. Explain the situation and ask what would make them comfortable."
+        ]
+      },
+      {
+        "id": "difficult-extra-06",
+        "prompt": "Your class partner has repeatedly arrived late for meetings. Your group presentation is tomorrow and some slides are still unfinished.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your class partner. Explain what the group needs and agree on a plan.",
+          "Talk to your instructor. Explain how the delay is affecting the group and suggest a solution."
+        ]
+      },
+      {
+        "id": "difficult-extra-07",
+        "prompt": "A friend asks to borrow the money you have set aside for a course. The friend needs to replace a broken phone before starting a new job.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your friend. Explain why you cannot lend the full amount and offer another kind of help.",
+          "Talk to a mutual friend. Explain the situation and suggest a respectful way to offer support."
+        ]
+      },
+      {
+        "id": "difficult-extra-08",
+        "prompt": "Your building manager plans to close the laundry room for repairs for two weeks without providing another option.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to the building manager. Explain how residents will be affected and propose a temporary arrangement.",
+          "Talk to a neighbour who wants to organize a complaint. Suggest a constructive first step."
+        ]
+      },
+      {
+        "id": "difficult-extra-09",
+        "prompt": "Your coworker wants to switch shifts with you to attend a recital, but the switch would leave you working late before an important appointment.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your coworker. Explain the conflict and offer another way to help.",
+          "Talk to your scheduler. Explain both commitments and ask about a different arrangement."
+        ]
+      },
+      {
+        "id": "difficult-extra-10",
+        "prompt": "Your cousin has invited several extra guests to the picnic you are organizing, but you have already ordered food for the original group.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your cousin. Explain the food problem and agree on a workable plan.",
+          "Talk to the caterer. Explain the change and ask about practical options."
+        ]
+      },
+      {
+        "id": "difficult-extra-11",
+        "prompt": "Your friend posted a group photo online, including a picture of you that you had asked them to keep private.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your friend. Explain how you feel and what you want them to do.",
+          "Talk to the organizer of the event. Ask for guidance on dealing with the situation discreetly."
+        ]
+      },
+      {
+        "id": "difficult-extra-12",
+        "prompt": "You and your roommate agreed to split cleaning duties. Recently your roommate has missed several turns because they are working overtime.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your roommate. Explain what has changed for you and suggest a new arrangement.",
+          "Talk to your other housemate. Explain the issue and suggest how the three of you could handle it fairly."
+        ]
+      },
+      {
+        "id": "difficult-extra-13",
+        "prompt": "You volunteered to help run a neighbourhood event, but the organizer has assigned you a job you are uncomfortable doing alone.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to the organizer. Explain your concern and ask for support or a different assignment.",
+          "Talk to another volunteer. Explain the situation and ask whether they would work with you."
+        ]
+      },
+      {
+        "id": "difficult-extra-14",
+        "prompt": "Your parents want you to take your younger sibling to an appointment, but it overlaps with the first session of a course you paid for.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your parents. Explain why the course matters and propose another ride.",
+          "Talk to your sibling. Explain why you cannot take them and offer a different kind of help."
+        ]
+      },
+      {
+        "id": "difficult-extra-15",
+        "prompt": "A colleague keeps sending urgent requests through a personal messaging app in the evenings, even though you agreed to use work channels.",
+        "choice_prompt": "Choose ONE:",
+        "choices": [
+          "Talk to your colleague. Explain the impact and suggest a way to handle genuine emergencies.",
+          "Talk to your team lead. Explain the pattern and propose a team communication guideline."
+        ]
+      }
+    ],
+    "opinion": [
+      {
+        "id": "opinion-carfree",
+        "prompt": "Some cities close their downtown streets to cars on weekends so that people can walk and cycle freely. Should your city do this? Explain your reasons."
+      },
+      {
+        "id": "opinion-phones",
+        "prompt": "Some people believe children under the age of 12 should not have their own smartphones. Do you agree or disagree? Explain your reasons."
+      },
+      {
+        "id": "opinion-remote",
+        "prompt": "Is it better for employees to work from home or to work in the office? Explain your opinion with reasons."
+      },
+      {
+        "id": "opinion-volunteer",
+        "prompt": "Should high school students be required to complete volunteer work in order to graduate? Explain your opinion with reasons."
+      },
+      {
+        "id": "opinion-tourism",
+        "prompt": "Some people think their town should spend money attracting more tourists. Others think the money should be spent on services for local residents. Which do you think is more important? Explain your reasons."
+      },
+      {
+        "id": "opinion-extra-01",
+        "prompt": "Should retail stores charge customers for paper shopping bags? Explain your opinion."
+      },
+      {
+        "id": "opinion-extra-02",
+        "prompt": "Should apartment buildings set aside some visitor parking spaces for short-term deliveries? Explain your reasons."
+      },
+      {
+        "id": "opinion-extra-03",
+        "prompt": "Is it better to have a single longer lunch break or two shorter breaks during the workday? Explain your opinion."
+      },
+      {
+        "id": "opinion-extra-04",
+        "prompt": "Should neighbourhood libraries stay open later on weekdays, even if they must shorten weekend hours? Explain your reasons."
+      },
+      {
+        "id": "opinion-extra-05",
+        "prompt": "Should employers provide a commuting allowance to people who take public transit? Explain your opinion."
+      },
+      {
+        "id": "opinion-extra-06",
+        "prompt": "Should community centres reserve some classes for beginners only? Explain your reasons."
+      },
+      {
+        "id": "opinion-extra-07",
+        "prompt": "Is it better for children to try several different sports or focus on one sport they enjoy? Explain your opinion."
+      },
+      {
+        "id": "opinion-extra-08",
+        "prompt": "Should restaurants include an automatic service charge for every table? Explain your reasons."
+      },
+      {
+        "id": "opinion-extra-09",
+        "prompt": "Should cities charge higher parking fees during major events downtown? Explain your opinion."
+      },
+      {
+        "id": "opinion-extra-10",
+        "prompt": "Is it better to give someone a practical gift or an experience? Explain your reasons."
+      },
+      {
+        "id": "opinion-extra-11",
+        "prompt": "Should schools teach a course on repairing and maintaining everyday items? Explain your opinion."
+      },
+      {
+        "id": "opinion-extra-12",
+        "prompt": "Should people be allowed to bring pets on public transit during rush hour? Explain your reasons."
+      },
+      {
+        "id": "opinion-extra-13",
+        "prompt": "Should employers offer a paid day off to employees who volunteer in the community? Explain your opinion."
+      },
+      {
+        "id": "opinion-extra-14",
+        "prompt": "Should movie theatres show fewer advertisements before a film even if ticket prices rise? Explain your reasons."
+      },
+      {
+        "id": "opinion-extra-15",
+        "prompt": "Should public parks reserve some areas for quiet activities, away from music and large gatherings? Explain your opinion."
+      }
+    ],
+    "unusual": [
+      {
+        "id": "unusual-bike",
+        "image": "images/unusual-bike.jpg",
+        "prompt": "You are shopping and see this unusual bicycle in a store window. Call a friend who cycles to work every day. Describe the bicycle and explain why your friend might want to buy it or not.",
+        "image_description": "An orange bicycle has a clear curved rain canopy above the saddle, a wire basket in front, a mirror on each side of the handlebar, and a small solar panel on the rear rack. A sign shows a price of $1,250."
+      },
+      {
+        "id": "unusual-sofa",
+        "image": "images/unusual-sofa.jpg",
+        "prompt": "You are at a furniture store and see this unusual sofa. Call a family member who is looking for new living-room furniture. Describe the sofa and explain why it may or may not be a good choice.",
+        "image_description": "A grey three-seat sofa has a small fridge built into the left armrest and bookshelves at the right. A wooden tray folds out from the right armrest near charging cables, and a lamp is mounted above it. A large drawer under the seats is open and contains blankets."
+      },
+      {
+        "id": "unusual-shoes",
+        "image": "images/unusual-shoes.jpg",
+        "prompt": "You see these unusual shoes at a sports store. Call a friend whose birthday is coming soon. Describe the shoes and explain why they would or would not make a good gift.",
+        "image_description": "Two white high-top trainers sit on a shop counter. One shoe shows small wheels protruding from the heel. The soles have blue light strips, the laces tighten with a dial, and a small screen sits on the side. A tag reads $340."
+      },
+      {
+        "id": "unusual-table",
+        "image": "images/unusual-table.jpg",
+        "prompt": "You are at a home show and see this unusual dining table. Call your friend who often hosts big family dinners. Describe the table and explain why your friend might want it or not.",
+        "image_description": "A round wooden dining table is set with white plates. A model train carries small dishes around the circular tabletop track. There is a green planter in the centre and drawers under the rim of the table."
+      },
+      {
+        "id": "unusual-backpack",
+        "prompt": "You are at a travel store and see a backpack with an unusual design. Call a friend who commutes by train and often has to wait at crowded stations. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-backpack.jpg",
+        "image_description": "A black backpack is standing beside a small attached fold-out stool. The stool has crossed legs and a dark seat. The backpack has several zipped pockets, bright trim, shoulder straps, and a side pocket holding a bottle."
+      },
+      {
+        "id": "unusual-umbrella",
+        "prompt": "You are at a shop near a transit station and see an umbrella with an unusual design. Call your sister, who walks her child to school in the rain. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-umbrella.jpg",
+        "image_description": "A large transparent umbrella with a wide, two-person canopy is open in a shop display. It has a single dark handle and a wrist loop. The extended canopy is designed to cover people walking side by side."
+      },
+      {
+        "id": "unusual-suitcase",
+        "prompt": "You are at a luggage store and see a suitcase with an unusual design. Call a friend who takes frequent short work trips. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-suitcase.jpg",
+        "image_description": "A black hard-shell suitcase is open on a shop floor. It has a telescoping handle with a cup holder and several colour-coded packing cubes inside. Swivelling wheels are visible at its base."
+      },
+      {
+        "id": "unusual-desk",
+        "prompt": "You are at a furniture showroom and see a desk with an unusual design. Call your cousin, who studies in a small apartment. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-desk.jpg",
+        "image_description": "A wooden cabinet on the wall folds down into a desk. The panel is held open by supports. The cabinet has a built-in light, a shelf, and a corkboard with papers pinned to it."
+      },
+      {
+        "id": "unusual-lunchbox",
+        "prompt": "You are at a kitchen supply store and see a lunchbox with an unusual design. Call a coworker who brings meals on long shifts. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-lunchbox.jpg",
+        "image_description": "A metal lunchbox with a large black handle is shown open. Inside are three separate food compartments. It has a timer display on the front, and a detachable power cable is lying beside it."
+      },
+      {
+        "id": "unusual-lamp",
+        "prompt": "You are at a homewares store and see a lamp with an unusual design. Call a family member who is furnishing a small bedroom. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-lamp.jpg",
+        "image_description": "A bedside lamp has a curved neck and a round light. Its oval base has a digital clock on the front, a wireless charging area with a phone resting on it, and a small tray holding keys."
+      },
+      {
+        "id": "unusual-stroller",
+        "prompt": "You are at a baby supply store and see a stroller with an unusual design. Call a friend who walks to the grocery store with a toddler. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-stroller.jpg",
+        "image_description": "A dark grey stroller has a clear rain cover partly open over the seat, a red latch on the frame, and a storage basket beneath the seat."
+      },
+      {
+        "id": "unusual-planter",
+        "prompt": "You are at a home show and see a planter with an unusual design. Call your aunt, who would like to grow herbs without a balcony. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-planter.jpg",
+        "image_description": "A white countertop planter holds four groups of herbs under a rectangular grow light. A water-level window is visible on the front of the base and there is a refill cap on the right."
+      },
+      {
+        "id": "unusual-mirror",
+        "prompt": "You are at a furniture shop and see a mirror with an unusual design. Call a friend who wants to organize a narrow entryway. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-mirror.jpg",
+        "image_description": "A rectangular mirror has a wide wooden frame and a light strip along the top. Along the bottom are a shelf for small objects and hooks, one of which holds a key ring."
+      },
+      {
+        "id": "unusual-headphones",
+        "prompt": "You are at an electronics shop and see a pair of headphones with an unusual design. Call a coworker looking for one setup for calls and commuting. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-headphones.jpg",
+        "image_description": "Black over-ear headphones are on a display stand. Two physical controls are visible on one ear cup. An open case containing earbuds and a detachable boom microphone are set out next to the headphones."
+      },
+      {
+        "id": "unusual-bench",
+        "prompt": "You are at a garden centre and see a bench with an unusual design. Call your parents, who are furnishing a small patio. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-bench.jpg",
+        "image_description": "A wooden garden bench has a built-in planter on the left and a small raised side table on the right. Its seat is propped up to reveal a storage compartment with a hose and cushions inside."
+      },
+      {
+        "id": "unusual-mug",
+        "prompt": "You are at an outdoor store and see a travel mug with an unusual design. Call a friend who makes tea on the way to work. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-mug.jpg",
+        "image_description": "A tall silver travel mug has a textured black grip, a wrist loop, and a dark lid with a small temperature indicator on top. A removable metal tea infuser is sitting next to the mug."
+      },
+      {
+        "id": "unusual-cart",
+        "prompt": "You are at a home goods store and see a shopping cart with an unusual design. Call a neighbour who buys groceries on foot and lives upstairs. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-cart.jpg",
+        "image_description": "A black and grey shopping trolley has a tall handle and a triangular three-wheel assembly on each side for going up steps. The large bag is open with groceries inside, and a smaller zipped pocket is visible on the front."
+      },
+      {
+        "id": "unusual-chair",
+        "prompt": "You are at a furniture showroom and see a desk chair with an unusual design. Call a friend who spends most of the day working from home. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-chair.jpg",
+        "image_description": "A black office chair has a mesh back, armrests, a wheeled base, and a separate headrest. The footrest is extended below the seat, and a removable lumbar cushion sits beside the chair on a display stand."
+      },
+      {
+        "id": "unusual-clock",
+        "prompt": "You are at a homewares store and see an alarm clock with an unusual design. Call your brother, who has trouble getting up on dark winter mornings. Describe what you see and explain why it might or might not be a good choice.",
+        "image": "images/unusual-clock.jpg",
+        "image_description": "A bedside alarm clock has a glowing semicircular light behind a large digital display, a snooze button on top, two dials on the side, and a ledge in front for a phone."
+      }
+    ],
+    "email": [
+      {
+        "id": "email-dishwasher",
+        "prompt": "Two weeks ago, you bought a new dishwasher from an online store. When it was delivered, you found that it was damaged and does not work properly.",
+        "instructions": "Write an email to the store's customer service department. In your email, do the following:",
+        "bullets": [
+          "Describe what you bought and when it arrived.",
+          "Explain what is wrong with the dishwasher.",
+          "Say what you would like the store to do."
+        ]
+      },
+      {
+        "id": "email-parking",
+        "prompt": "For the past month, a car belonging to someone in a nearby house has often been parked so that it blocks part of your driveway. You do not know the owner well.",
+        "instructions": "Write an email to your neighbour. In your email, do the following:",
+        "bullets": [
+          "Introduce yourself and explain the problem.",
+          "Describe how this problem has affected you.",
+          "Suggest a solution that would work for both of you."
+        ]
+      },
+      {
+        "id": "email-wedding",
+        "prompt": "A close friend from your hometown has invited you to her wedding next month. Unfortunately, you will not be able to attend.",
+        "instructions": "Write an email to your friend. In your email, do the following:",
+        "bullets": [
+          "Congratulate her and thank her for the invitation.",
+          "Explain why you cannot attend.",
+          "Suggest another way that you could celebrate with her."
+        ]
+      },
+      {
+        "id": "email-community",
+        "prompt": "Your local community centre is planning its programs for next summer and has asked residents for ideas.",
+        "instructions": "Write an email to the manager of the community centre. In your email, do the following:",
+        "bullets": [
+          "Describe a program or activity you would like the centre to offer.",
+          "Explain who would benefit from it and how.",
+          "Say how you could help to organize it."
+        ]
+      },
+      {
+        "id": "email-hotel",
+        "prompt": "You recently stayed at a hotel for a family event. One staff member gave you excellent service, but there was also one part of your stay that could be improved.",
+        "instructions": "Write an email to the hotel manager. In your email, do the following:",
+        "bullets": [
+          "Describe your stay and the reason for your visit.",
+          "Explain what the staff member did and why you appreciated it.",
+          "Suggest one improvement the hotel could make."
+        ]
+      },
+      {
+        "id": "email-extra-01",
+        "prompt": "Your prepaid bus pass stopped working even though it still has two weeks left.",
+        "instructions": "Write an email to the transit customer service team. In your email, do the following:",
+        "bullets": [
+          "Give the pass details and describe what happened when you tried to use it.",
+          "Explain how the issue has affected your travel.",
+          "Request a specific solution."
+        ]
+      },
+      {
+        "id": "email-extra-02",
+        "prompt": "The instructor of a workshop you attended did an excellent job, but the room was hard to access.",
+        "instructions": "Write an email to the workshop organizer. In your email, do the following:",
+        "bullets": [
+          "Name the workshop and explain why you attended.",
+          "Describe what the instructor did well.",
+          "Explain the access issue and suggest an improvement."
+        ]
+      },
+      {
+        "id": "email-extra-03",
+        "prompt": "You ordered a desk for home delivery and received the wrong model.",
+        "instructions": "Write an email to the furniture store. In your email, do the following:",
+        "bullets": [
+          "Describe your order and what was delivered.",
+          "Explain why the difference matters to you.",
+          "Ask for an exchange and give your availability."
+        ]
+      },
+      {
+        "id": "email-extra-04",
+        "prompt": "A neighbour watered your plants while you travelled and noticed a leak that prevented damage.",
+        "instructions": "Write an email to your neighbour. In your email, do the following:",
+        "bullets": [
+          "Thank your neighbour for looking after the plants.",
+          "Explain what the timely warning helped you do.",
+          "Offer a specific way to return the favour."
+        ]
+      },
+      {
+        "id": "email-extra-05",
+        "prompt": "A gym changed the schedule for a class you paid for, and you can no longer attend.",
+        "instructions": "Write an email to the gym manager. In your email, do the following:",
+        "bullets": [
+          "Describe the class and relevant schedule change.",
+          "Explain how the new time conflicts with your schedule.",
+          "Request a transfer or another solution."
+        ]
+      },
+      {
+        "id": "email-extra-06",
+        "prompt": "A local shop you work with is interested in donating surplus supplies to your volunteer group.",
+        "instructions": "Write an email to the shop owner. In your email, do the following:",
+        "bullets": [
+          "Introduce the group and explain what it does.",
+          "Describe which supplies would be useful and why.",
+          "Arrange a time and method for collecting them."
+        ]
+      },
+      {
+        "id": "email-extra-07",
+        "prompt": "A construction crew outside your home has repeatedly worked before the hours advertised in the notice.",
+        "instructions": "Write an email to the project coordinator. In your email, do the following:",
+        "bullets": [
+          "Describe when the work has been starting.",
+          "Explain how it is affecting your household.",
+          "Ask for a practical change or advance notice."
+        ]
+      },
+      {
+        "id": "email-extra-08",
+        "prompt": "You moved into an apartment and found that one of the promised appliances is missing.",
+        "instructions": "Write an email to your property manager. In your email, do the following:",
+        "bullets": [
+          "Identify your unit and the missing appliance.",
+          "Explain why the missing item is a problem.",
+          "Ask what the manager can do and when."
+        ]
+      },
+      {
+        "id": "email-extra-09",
+        "prompt": "A friend wants to visit during a week when you are busy with exams.",
+        "instructions": "Write an email to your friend. In your email, do the following:",
+        "bullets": [
+          "Say why you are excited about the visit.",
+          "Explain why the dates are difficult.",
+          "Offer alternative dates and an idea for what you could do together."
+        ]
+      },
+      {
+        "id": "email-extra-10",
+        "prompt": "You left a backpack at an outdoor recreation facility last weekend.",
+        "instructions": "Write an email to the facility manager. In your email, do the following:",
+        "bullets": [
+          "Say when and where you think you left it.",
+          "Describe the backpack and something inside it.",
+          "Ask how to verify that it is yours and arrange pickup."
+        ]
+      },
+      {
+        "id": "email-extra-11",
+        "prompt": "Your team recently used a catering service for a lunch meeting. The food arrived on time, but some dietary requests were missed.",
+        "instructions": "Write an email to the caterer. In your email, do the following:",
+        "bullets": [
+          "Describe the order and what went well.",
+          "Explain which kinds of requests were missed and their effect.",
+          "Request a follow-up and suggest a way to avoid the problem."
+        ]
+      },
+      {
+        "id": "email-extra-12",
+        "prompt": "You bought tickets for an event that was rescheduled to a date you cannot attend.",
+        "instructions": "Write an email to the event organizer. In your email, do the following:",
+        "bullets": [
+          "Identify the event and the tickets you bought.",
+          "Explain why you cannot attend the new date.",
+          "Ask for a refund or explain which alternative would work."
+        ]
+      },
+      {
+        "id": "email-extra-13",
+        "prompt": "You want your employer to let you attend a one-day professional workshop.",
+        "instructions": "Write an email to your manager. In your email, do the following:",
+        "bullets": [
+          "Describe the workshop and when it takes place.",
+          "Explain how the team would benefit.",
+          "Offer a plan for covering your work while you attend."
+        ]
+      },
+      {
+        "id": "email-extra-14",
+        "prompt": "Your community centre removed the bulletin board that residents used to advertise free events.",
+        "instructions": "Write an email to the centre director. In your email, do the following:",
+        "bullets": [
+          "Explain how residents used the board.",
+          "Describe a problem created by its removal.",
+          "Suggest a practical replacement and offer to help."
+        ]
+      },
+      {
+        "id": "email-extra-15",
+        "prompt": "A colleague is leaving the organization before you can thank them in person.",
+        "instructions": "Write an email to your colleague. In your email, do the following:",
+        "bullets": [
+          "Describe something they did that helped you.",
+          "Explain how it affected your work.",
+          "Wish them well and suggest a way to stay in touch."
+        ]
+      }
+    ],
+    "survey": [
+      {
+        "id": "survey-library",
+        "prompt": "Your city has money for one new project in your neighbourhood. The city is asking residents which project they prefer.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Build a new public library branch with study rooms and children's programs."
+          },
+          {
+            "label": "Option B",
+            "name": "Build a covered outdoor sports facility that can be used all year."
+          }
+        ]
+      },
+      {
+        "id": "survey-workweek",
+        "prompt": "Your company is considering a change to work schedules and has asked all employees for their opinion.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "A four-day work week with longer working hours each day."
+          },
+          {
+            "label": "Option B",
+            "name": "A five-day work week with flexible start and finish times."
+          }
+        ]
+      },
+      {
+        "id": "survey-school",
+        "prompt": "Your local school board is asking parents and residents about a change to the school day for high school students.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Start the school day one hour later so that students can get more sleep."
+          },
+          {
+            "label": "Option B",
+            "name": "Keep the current start time and add free after-school programs."
+          }
+        ]
+      },
+      {
+        "id": "survey-commonroom",
+        "prompt": "Your apartment building has an empty common room. The building manager is asking residents how it should be used.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Turn it into a small fitness room with exercise machines."
+          },
+          {
+            "label": "Option B",
+            "name": "Turn it into a play room for children and families."
+          }
+        ]
+      },
+      {
+        "id": "survey-foodtrucks",
+        "prompt": "Your city council is deciding whether to change the rules for large city parks and wants to hear from residents.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Allow food trucks to sell food in large parks during the summer."
+          },
+          {
+            "label": "Option B",
+            "name": "Keep parks free of businesses and build more picnic areas instead."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-01",
+        "prompt": "The city wants to improve a busy walking route and is asking residents how to spend the available funds.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Add better lighting and pedestrian crossings on the existing route."
+          },
+          {
+            "label": "Option B",
+            "name": "Build a shorter walking route with benches and trees."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-02",
+        "prompt": "Your company can offer one new benefit and has asked employees which would help them more.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Subsidize public transit passes."
+          },
+          {
+            "label": "Option B",
+            "name": "Provide a yearly allowance for professional courses."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-03",
+        "prompt": "Your library is considering changing its weekend schedule.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Open earlier on Saturdays and leave Sunday hours as they are."
+          },
+          {
+            "label": "Option B",
+            "name": "Extend Sunday hours and leave Saturday hours as they are."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-04",
+        "prompt": "Your apartment board is considering how to use a wide strip of land behind the building.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Create garden plots for residents."
+          },
+          {
+            "label": "Option B",
+            "name": "Build a sheltered seating area with picnic tables."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-05",
+        "prompt": "The local recreation centre wants to add a new option for people who cannot attend during business hours.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Offer weekday evening fitness classes."
+          },
+          {
+            "label": "Option B",
+            "name": "Offer longer weekend drop-in sessions."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-06",
+        "prompt": "Your city is deciding how to improve a large outdoor market.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Provide a covered structure so stalls can operate in the rain."
+          },
+          {
+            "label": "Option B",
+            "name": "Add a free shuttle linking the market with major transit stops."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-07",
+        "prompt": "Your college wants to improve access to course materials.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Offer downloadable digital textbooks at no extra cost."
+          },
+          {
+            "label": "Option B",
+            "name": "Expand the supply of print textbooks students can borrow."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-08",
+        "prompt": "Your neighbourhood has funding for a new waste reduction service.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Provide a weekly curbside collection service for compost."
+          },
+          {
+            "label": "Option B",
+            "name": "Open a permanent depot for repairing and donating household items."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-09",
+        "prompt": "An employer is asking staff how they would prefer to receive recognition for outstanding work.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Receive a small bonus or gift card."
+          },
+          {
+            "label": "Option B",
+            "name": "Receive an extra paid afternoon off."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-10",
+        "prompt": "Your local pool is proposing new programming for older residents.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Offer low-cost group swimming lessons."
+          },
+          {
+            "label": "Option B",
+            "name": "Reserve quieter times for independent lane swimming."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-11",
+        "prompt": "Your town has collected money for a summer public event.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Hold one large outdoor concert in the town centre."
+          },
+          {
+            "label": "Option B",
+            "name": "Host a series of small events in different neighbourhoods."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-12",
+        "prompt": "The school board is asking how it should improve student transportation.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Add more school buses to long routes."
+          },
+          {
+            "label": "Option B",
+            "name": "Subsidize public transit passes for older students."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-13",
+        "prompt": "Your city wants to reduce the number of collisions at busy intersections.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Add more pedestrian-only crossing phases at traffic lights."
+          },
+          {
+            "label": "Option B",
+            "name": "Lower speed limits and install more speed monitoring signs."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-14",
+        "prompt": "Your workplace is deciding how to use an empty floor.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Create quiet rooms where employees can focus."
+          },
+          {
+            "label": "Option B",
+            "name": "Create shared meeting and collaboration spaces."
+          }
+        ]
+      },
+      {
+        "id": "survey-extra-15",
+        "prompt": "The city has asked residents how it should make its parks more useful in cold weather.",
+        "instructions": "Choose the option that you prefer. Explain the reasons for your choice.",
+        "options": [
+          {
+            "label": "Option A",
+            "name": "Build covered seating areas with better wind protection."
+          },
+          {
+            "label": "Option B",
+            "name": "Maintain selected walking paths throughout the winter."
+          }
+        ]
+      }
+    ]
+  }
+}

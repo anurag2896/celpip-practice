@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Helvetica, Arial, sans-serif">
+<rect width="800" height="500" fill="#efe9df"/>
+<rect y="390" width="800" height="110" fill="#c9a27c"/>
+<rect x="0" y="0" width="800" height="390" fill="#efe9df"/>
+<rect x="190" y="160" width="420" height="90" rx="18" fill="#8d939c"/><rect x="190" y="245" width="420" height="80" rx="10" fill="#a2a8b0"/><path d="M330,245 v80 M470,245 v80" stroke="#7d838b" stroke-width="3"/><rect x="200" y="325" width="400" height="40" fill="#7d838b"/><rect x="230" y="333" width="340" height="26" rx="4" fill="#bfa68a" stroke="#6d5a44"/><path d="M380,346 h40" stroke="#6d5a44" stroke-width="4"/><path d="M240,333 q20,-10 40,0 q20,-10 40,0" stroke="#d24b4b" stroke-width="6" fill="none"/>
+<rect x="100" y="200" width="95" height="165" rx="8" fill="#f8f8f8" stroke="#999" stroke-width="3"/><rect x="178" y="230" width="6" height="50" rx="3" fill="#999"/><text x="147" y="320" font-size="12" text-anchor="middle" fill="#777">COLD</text>
+<rect x="605" y="200" width="95" height="165" fill="#8a5a33"/><rect x="613" y="210" width="79" height="66" fill="#5e3a1e"/><rect x="613" y="286" width="79" height="66" fill="#5e3a1e"/>
+<rect x="616" y="220" width="10" height="56" fill="#c0392b"/>
+<rect x="616" y="298" width="10" height="54" fill="#f1c40f"/>
+<rect x="628" y="226" width="10" height="50" fill="#2980b9"/>
+<rect x="628" y="302" width="10" height="50" fill="#8e44ad"/>
+<rect x="640" y="220" width="10" height="56" fill="#27ae60"/>
+<rect x="640" y="306" width="10" height="46" fill="#e67e22"/>
+<rect x="652" y="226" width="10" height="50" fill="#f1c40f"/>
+<rect x="652" y="298" width="10" height="54" fill="#c0392b"/>
+<rect x="664" y="220" width="10" height="56" fill="#8e44ad"/>
+<rect x="664" y="302" width="10" height="50" fill="#2980b9"/>
+<rect x="676" y="226" width="10" height="50" fill="#e67e22"/>
+<rect x="676" y="306" width="10" height="46" fill="#27ae60"/>
+<rect x="350" y="150" width="100" height="12" fill="#6d4c33"/><path d="M400,150 v-45" stroke="#333" stroke-width="4"/><path d="M375,105 h50 l-10,-30 h-30 z" fill="#ffe08a" stroke="#c9a23a" stroke-width="2"/>
+<path d="M395,250 q-10,30 -40,40 q-20,6 -15,25" stroke="#222" stroke-width="3" fill="none"/><rect x="332" y="312" width="12" height="8" fill="#222"/><path d="M405,250 q15,25 45,32 q20,6 18,30" stroke="#fff" stroke-width="3" fill="none"/><rect x="462" y="308" width="12" height="8" fill="#ddd" stroke="#999"/>
+<rect x="560" y="40" width="220" height="60" fill="#fff" stroke="#333" stroke-width="2"/><text x="670" y="66" font-size="18" text-anchor="middle" font-weight="bold">Space Saver Sofa</text><text x="670" y="90" font-size="18" text-anchor="middle" fill="#c0392b" font-weight="bold">$2,899</text>
+</svg>

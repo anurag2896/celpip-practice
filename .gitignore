@@ -1,0 +1,14 @@
+# local environment and downloaded model (re-created by setup.sh)
+.venv/
+.tools/
+models/
+__pycache__/
+# your practice recordings and answers stay on this Mac
+sessions/
+web/_test/
+.DS_Store
+selftest/
+# official CELPIP PDFs (copyrighted by Prometric) – download them from the links in README.md
+reference/
+
+profiles.json
